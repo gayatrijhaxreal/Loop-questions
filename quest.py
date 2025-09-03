@@ -59,3 +59,62 @@ if factor_sum == n:
 else:
     print(f"{n} is not a perfect number.")  
 
+"""Check wether the number is prime or not """
+is_prime = True
+if n < 2:
+    is_prime = False
+else:
+    for i in range(2, int(n**0.5) + 1):
+        if n % i == 0:
+            is_prime = False
+            break
+if is_prime:
+    print(f"{n} is a prime number.")
+else:
+    print(f"{n} is not a prime number.")
+
+"""- Reverse a string without using in build functions."""
+
+
+string = input("Enter a string: ")
+reversed_string = ""
+for char in string:
+    reversed_string = char + reversed_string
+print(f"Reversed string is: {reversed_string}")
+
+"""Check string is Pallindrome or not """
+
+if string == reversed_string:
+    print(f"{string} is a palindrome.")
+else:
+    print(f"{string} is not a palindrome.")
+
+""" Count all letters, digits, and special symbols from a given
+string
+
+ Given: str1 = "P@#yn26at^&i5ve"
+
+ Expected Outcome:
+
+ Total counts of chars, digits, and symbols
+
+ Chars = 8
+
+ Digits = 3
+
+ Symbol = 4"""
+
+str1 = "P@#yn26at^&i5ve"
+chars = 0
+digits = 0
+symbols = 0
+for char in str1:
+    if char.isalpha():
+        chars += 1
+    elif char.isdigit():
+        digits += 1
+    else:
+        symbols += 1
+print(f"Chars = {chars}")
+print(f"Digits = {digits}")
+print(f"Symbols = {symbols}")
